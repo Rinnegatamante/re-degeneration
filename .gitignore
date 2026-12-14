@@ -1,0 +1,10 @@
+# Local reference binaries and generated analysis
+/reference/
+/analysis/
+/build/
+*.apk
+*.vpk
+*.elf
+*.self
+*.zip
+__pycache__/
